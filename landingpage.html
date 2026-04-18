@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Memento Mori Collection - Your Eternal Legacy</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=EB+Garamond:wght@400;500;600&family=Rajdhani:wght@400;500;600&family=Cinzel:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-[#0A0A0A] text-[#F0EADC]">
+
+    <div id="scroll-progress"></div>
+    <div id="cursor"></div>
+    <div id="cursor-ring"></div>
+
+    <canvas id="dust-canvas"></canvas>
+    <canvas id="lightning-canvas"></canvas>
+
+<nav id="main-nav" class="fixed top-0 left-0 right-0 z-50 bg-black/95 border-b border-[#F0EADC]/10">
+    <div class="max-w-[1440px] mx-auto px-8 py-6 flex items-center justify-between">
+        <ul class="flex items-center gap-8 font-rajdhani text-xs tracking-[0.25em] text-[#F0EADC] reveal-slow visible" style="transition-delay:0.1s">
+            <li><a href="#" class="hover:opacity-60 transition-opacity">HOME</a></li>
+            <li><a href="#" class="hover:opacity-60 transition-opacity">ABOUT</a></li>
+            <li><a href="#" class="hover:opacity-60 transition-opacity">CONTACT</a></li>
+        </ul>
+        <div class="font-cinzel text-sm tracking-[0.4em] text-[#F0EADC] reveal-slow visible absolute left-1/2 -translate-x-1/2" style="transition-delay:0.2s">
+            CARPE DIEM
+        </div>
+        <button class="font-rajdhani text-xs tracking-[0.25em] px-8 py-3 bg-[#F0EADC] text-[#0A0A0A] hover:bg-[#F0EADC]/90">
+            EXPLORE
+        </button>
+    </div>
+</nav>
+
+    <section class="relative bg-[#0A0A0A] pt-32 pb-24 min-h-screen flex items-center">
+        <div class="max-w-[1440px] mx-auto px-8 w-full">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h1 class="font-playfair text-7xl font-bold mb-8 text-[#F0EADC] leading-tight parallax-hero split-text" data-split>
+                        Your Eternal <span class="italic">Legacy</span>
+                    </h1>
+                    
+                    <p class="font-garamond text-xl text-[#F0EADC]/90 mb-12 leading-relaxed reveal" style="transition-delay:0.35s">
+                        A profound exploration of mortality and beauty, where Victorian elegance meets the eternal dance of life and death. Each piece whispers of time's inexorable passage.
+                    </p>
+                    
+                    <button class="reveal font-rajdhani text-sm tracking-[0.3em] px-16 py-4 bg-[#0A0A0A] text-[#F0EADC] border-2 border-[#F0EADC] hover:bg-[#F0EADC] hover:text-[#0A0A0A]" style="transition-delay:0.5s">
+                        START FREE TRIAL
+                    </button>
+                </div>
+
+                <div class="reveal-right flex justify-center items-center" style="transition-delay:0.2s">
+                        <div class="w-full max-w-md float-anim">
+                            <div class="aspect flex items-center justify-center p-4">
+                                <img src="../src/imports/DesignWireframeFromImage/b971f63f2a2b05573d2c41aed8549608dcc56893.png" 
+                                    alt="Gothic Border" 
+                                    class="card-image w-full h-auto"
+                                    style="filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.9)) brightness(0.9) contrast(1.1)"/>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="relative bg-[#0A0A0A] py-20 ">
+        <span class="line-wipe mx-auto mb-12 block max-w-[600px]"></span>
+        <div class="max-w-[1440px] mx-auto px-8 text-center">
+            <p class="font-playfair text-3xl italic text-[#F0EADC] mb-8 reveal-slow">
+                The Chronicle of Remembrance
+            </p>
+            <p class="font-garamond text-xl text-[#F0EADC]/80 max-w-3xl mx-auto leading-relaxed reveal" style="transition-delay:0.2s">
+                In the shadow of death, we find the truest beauty. Each artifact whispers of eternal truths, reminding us that all splendor fades, yet love endures beyond the veil.
+            </p>
+        </div>
+        <span class="line-wipe mx-auto mt-12 block max-w-[600px]"></span>
+    </section>
+
+    <section class="relative bg-[#0A0A0A] py-24">
+        <div class="max-w-[1440px] mx-auto px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+                <div class="reveal-left">
+                    <p class="font-cinzel text-xs tracking-[0.3em] text-[#F0EADC]/40 mb-4 uppercase">Collection I</p>
+                    <h2 class="font-playfair text-5xl font-bold mb-8 text-[#F0EADC]">
+                        Artifacts of <span class="italic">Eternity</span>
+                    </h2>
+                    <p class="font-garamond text-xl text-[#F0EADC]/80 mb-10 leading-relaxed">
+                        Born from the depths of Victorian mourning culture, our collection embodies the paradox of beauty in decay. Each piece tells a story of love, loss, and the eternal cycle.
+                    </p>
+                    <div class="space-y-4 mb-10 reveal-stagger">
+                        <div class="flex items-start gap-3">
+                            <div class="w-2 h-2 rounded-full bg-[#F0EADC] mt-2 flex-shrink-0"></div>
+                            <span class="font-garamond text-lg text-[#F0EADC]">Hand-crafted with Victorian techniques</span>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-2 h-2 rounded-full bg-[#F0EADC] mt-2 flex-shrink-0"></div>
+                            <span class="font-garamond text-lg text-[#F0EADC]">Preserved through centuries</span>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-2 h-2 rounded-full bg-[#F0EADC] mt-2 flex-shrink-0"></div>
+                            <span class="font-garamond text-lg text-[#F0EADC]">Meditation on mortality</span>
+                        </div>
+                    </div>
+                    <button class="reveal font-rajdhani text-sm tracking-[0.3em] px-12 py-4 border-2 border-[#F0EADC] text-[#F0EADC] hover:bg-[#F0EADC] hover:text-[#0A0A0A]">
+                        LEARN MORE →
+                    </button>
+                </div>
+                
+                <div class="reveal-right flex justify-center">
+                    <div class="w-full max-w-lg card-hover">
+                        <div class="aspect-square flex items-center justify-center">
+                            <div class="aspect flex items-center justify-center p-4">
+                               <img src="../src/imports/DesignWireframeFromImage/1d01c3c6df5ae633af77097dd60f6bbc61bcc61a.png" 
+                                    alt="Gothic Bat" 
+                                    class="card-image w-full h-auto"
+                                    style="filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.9)) brightness(0.9) contrast(1.1)"/>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="relative bg-maroon-parallax py-24">
+        <div class="max-w-[1440px] mx-auto px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+                <div class="reveal-scale flex justify-center order-2 lg:order-1">
+                    <div class="w-full max-w-md card-hover ">
+                        <div class="aspect-square flex items-center justify-center">
+                            <div class="text-center">
+                                <div class="aspect flex items-center justify-center p-4">
+                                <img src="../src/imports/image-16.png"
+                                        alt="Gothic Victorian Dress" 
+                                        class="card-image w-full h-auto"
+                                        style="filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.9)) brightness(0.9) contrast(1.1)"/>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="order-1 lg:order-2 reveal-right">
+                    <p class="font-cinzel text-xs tracking-[0.3em] text-[#F0EADC]/40 mb-4 uppercase">Collection II</p>
+                    <h2 class="font-playfair text-5xl font-bold mb-8 text-[#F0EADC]">
+                        A Dance with <span class="italic">Death</span>
+                    </h2>
+                    <p class="font-garamond text-xl text-[#F0EADC]/90 mb-10 leading-relaxed">
+                        Each creation emerges from centuries-old techniques, where master artisans pour their souls into every intricate detail. The delicate balance of beauty and melancholy transforms grief into eternal elegance.
+                    </p>
+                    <button class="font-rajdhani text-sm tracking-[0.3em] px-12 py-4 border-2 border-[#F0EADC] text-[#F0EADC] hover:bg-[#F0EADC] hover:text-[#3D0814]">
+                        DISCOVER →
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="relative bg-[#0A0A0A] py-24">
+        <div class="max-w-[1440px] mx-auto px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+                <div class="reveal-left">
+                    <p class="font-cinzel text-xs tracking-[0.3em] text-[#F0EADC]/40 mb-4 uppercase">Collection III</p>
+                    <h2 class="font-playfair text-5xl font-bold mb-8 text-[#F0EADC] leading-tight">
+                        Crafted from <span class="italic glimmer-text">Shadow & Light</span>
+                    </h2>
+                    <p class="font-garamond text-xl text-[#F0EADC]/80 mb-8 leading-relaxed">
+                        From hair work to jet carving, our collection preserves the sacred art of Victorian mourning jewelry, transforming grief into eternal elegance.
+                    </p>
+                    <p class="font-garamond text-xl text-[#F0EADC]/60 mb-10 leading-relaxed italic">
+                        "In beauty, we find consolation. In craft, we discover immortality."
+                    </p>
+                    <div class="flex items-center gap-4 reveal" style="transition-delay:0.3s">
+                        <div class="w-12 h-12 rounded-full border-2 border-[#F0EADC] flex items-center justify-center card-hover">
+                            <span class="font-cinzel text-xs text-[#F0EADC]">VM</span>
+                        </div>
+                        <div>
+                            <p class="font-garamond text-base text-[#F0EADC] font-semibold">Victoria Mortensen</p>
+                            <p class="text-sm text-[#F0EADC]/60 tracking-wide">Curator of Ephemera</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="reveal-right flex justify-center">
+                    <div class="w-full max-w-lg card-hover ">
+                        <div class="aspect-[3/4] flex items-center justify-center">
+                            <div class="aspect flex items-center justify-center p-4">
+                                <img src="../src/imports/DesignWireframeFromImage/b3ab8fb8378a895fc04e3c2b926e2acb789aee45.png"
+                                        alt="White Mirror" 
+                                        class="card-image w-full h-auto"
+                                        style="filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.9)) brightness(0.9) contrast(1.1)"/>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="relative bg-[#0A0A0A] py-32">
+        <div class="max-w-4xl mx-auto px-8 text-center reveal-slow">
+            <div class="font-playfair text-7xl text-[#F0EADC]/10 mb-4 select-none">"</div>
+            <p class="font-playfair text-3xl italic text-[#F0EADC] mb-10 leading-relaxed">
+                Each a chasm of eternal regret, memories of lace and decrease fades, yet love endures beyond the veil.
+            </p>
+            <div class="w-14 h-14 rounded-full border-2 border-[#F0EADC] flex items-center justify-center mx-auto mb-4 card-hover">
+                <span class="font-cinzel text-sm text-[#F0EADC]">EM</span>
+            </div>
+            <p class="font-garamond text-base text-[#F0EADC]/70">Eleanor Mortis</p>
+        </div>
+    </section>
+
+    <section class="relative  py-24">
+        <div class="max-w-[1440px] mx-auto px-8">
+            <div class="text-center mb-16 reveal">
+                <h2 class="font-playfair text-5xl font-bold mb-6 text-[#F0EADC]">
+                    The Eternal Collection
+                </h2>
+                <p class="font-garamond text-xl text-[#F0EADC]/70 max-w-3xl mx-auto leading-relaxed">
+                    Explore our curated selection of Victorian mourning artifacts, each piece a testament to love's endurance beyond mortality.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 reveal-stagger">
+                <div class="group cursor-pointer card-hover">
+                    <div class="aspect-square mb-6 relative overflow-hidden ">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="aspect flex items-center justify-center p-4">
+                                <img src="../src/imports/DesignWireframeFromImage/d84477f4ddf6bdec07b9e0baf321ac9e61f3a7d4.png"
+                                        alt="The Eternal LOcket" 
+                                        class="card-image w-full h-auto"
+                                    style="filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.9)) brightness(0.9) contrast(1.1)"/>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="font-playfair text-2xl mb-3 text-[#F0EADC] text-center group-hover:opacity-70 transition-opacity">The Eternal Locket</h3>
+                    <p class="text-sm text-[#F0EADC]/50 text-center tracking-widest group-hover:text-[#F0EADC]/80 transition-colors">Learn More →</p>
+                </div>
+                
+                <div class="group cursor-pointer card-hover" style="margin-top: 2rem">
+                    <div class="aspect-square mb-6 relative overflow-hidden ">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="aspect flex items-center justify-center p-4">
+                                <img src="../src/imports/DesignWireframeFromImage/b2a24708a2a4d73ef55a4d9e80cd9f4432257dde.png" 
+                                        alt="Anatomical Heart" 
+                                        class="card-image w-full h-auto"
+                                    style="filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.9)) brightness(0.9) contrast(1.1)"/>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="font-playfair text-2xl mb-3 text-[#F0EADC] text-center group-hover:opacity-70 transition-opacity">Anatomical Heart</h3>
+                    <p class="text-sm text-[#F0EADC]/50 text-center tracking-widest group-hover:text-[#F0EADC]/80 transition-colors">Learn More →</p>
+                </div>
+                
+                <div class="group cursor-pointer card-hover">
+                    <div class="aspect-square mb-6 relative overflow-hidden ">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="aspect flex items-center justify-center p-4">
+                                <img src="../src/imports/DesignWireframeFromImage/bd6ddff4d50ba6859579cfe594e1b00362738990.png" 
+                                        alt="Victorian Collar" 
+                                        class="card-image w-full h-auto"
+                                    style="filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.9)) brightness(0.9) contrast(1.1)"/>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="font-playfair text-2xl mb-3 text-[#F0EADC] text-center group-hover:opacity-70 transition-opacity">Victorian Collar</h3>
+                    <p class="text-sm text-[#F0EADC]/50 text-center tracking-widest group-hover:text-[#F0EADC]/80 transition-colors">Learn More →</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="relative bg-[#0A0A0A] py-20 border-t border-[#F0EADC]/10">
+        <div class="max-w-[1440px] mx-auto px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16 reveal-stagger">
+                <div class="md:col-span-2">
+                    <h3 class="font-cinzel text-sm tracking-[0.3em] mb-6 text-[#F0EADC] uppercase">Latest Chronicle</h3>
+                    <h4 class="font-playfair text-3xl mb-6 text-[#F0EADC]">Ready to embrace eternity?</h4>
+                    <p class="font-garamond text-lg text-[#F0EADC]/70 leading-relaxed mb-8">
+                        Subscribe to receive curated tales of mortality, exclusive previews of new acquisitions, and invitations to private viewings. Each newsletter whispers of time's beauty.
+                    </p>
+                </div>
+                
+                <div>
+                    <h3 class="font-cinzel text-sm tracking-wider mb-6 text-[#F0EADC]/60 uppercase">Collection</h3>
+                    <div class="space-y-3 font-garamond text-base text-[#F0EADC]">
+                        <div><a href="#" class="hover:opacity-60 transition-opacity">Lockets</a></div>
+                        <div><a href="#" class="hover:opacity-60 transition-opacity">Brooches</a></div>
+                        <div><a href="#" class="hover:opacity-60 transition-opacity">Rings</a></div>
+                        <div><a href="#" class="hover:opacity-60 transition-opacity">Pendants</a></div>
+                        <div><a href="#" class="hover:opacity-60 transition-opacity">Collars</a></div>
+                        <div><a href="#" class="hover:opacity-60 transition-opacity">Archive</a></div>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="font-cinzel text-sm tracking-wider mb-6 text-[#F0EADC]/60 uppercase">About</h3>
+                    <div class="space-y-3 font-garamond text-base text-[#F0EADC]">
+                        <div><a href="#" class="hover:opacity-60 transition-opacity">Our Story</a></div>
+                        <div><a href="#" class="hover:opacity-60 transition-opacity">Craft</a></div>
+                        <div><a href="#" class="hover:opacity-60 transition-opacity">History</a></div>
+                        <div><a href="#" class="hover:opacity-60 transition-opacity">Gallery</a></div>
+                        <div><a href="#" class="hover:opacity-60 transition-opacity">Contact</a></div>
+                        <div><a href="#" class="hover:opacity-60 transition-opacity">Press</a></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="pt-8 border-t border-[#F0EADC]/10 flex flex-col md:flex-row justify-between items-center gap-4">
+                <div class="text-xs text-[#F0EADC]/40">© 1503 — 2024 Memento Mori Collection</div>
+                <div class="flex gap-6 text-xs text-[#F0EADC]/50">
+                    <a href="#" class="hover:opacity-60 transition-opacity">Privacy</a>
+                    <span>—</span>
+                    <a href="#" class="hover:opacity-60 transition-opacity">Terms</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
